@@ -1,6 +1,6 @@
 {
   "schema": "forge-line.telemetry/v1",
-  "index_updated_at": "2026-12-13T23:59:05Z",
+  "index_updated_at": "2026-12-14T13:02:03Z",
   "days": [
     {
       "date": "2026-10-03",
@@ -9223,6 +9223,18 @@
       "polls": 1,
       "vehicle_records": 98,
       "path": "data/2026-12-13T15.jsonl"
+    },
+    {
+      "date": "2026-12-14",
+      "polls": 1,
+      "vehicle_records": 326,
+      "path": "data/2026-12-14.jsonl"
+    },
+    {
+      "date": "2026-12-14T05",
+      "polls": 1,
+      "vehicle_records": 0,
+      "path": "data/2026-12-14T05.jsonl"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
   "schema": "forge-line.telemetry/v1",
-  "index_updated_at": "2026-12-16T15:46:03Z",
+  "index_updated_at": "2026-12-17T02:58:33Z",
   "days": [
     {
       "date": "2026-10-03",
@@ -9310,9 +9310,81 @@
     },
     {
       "date": "2026-12-16T15",
-      "polls": 7,
-      "vehicle_records": 704,
+      "polls": 11,
+      "vehicle_records": 1243,
       "path": "data/2026-12-16T15.jsonl"
+    },
+    {
+      "date": "2026-12-16T16",
+      "polls": 11,
+      "vehicle_records": 1492,
+      "path": "data/2026-12-16T16.jsonl"
+    },
+    {
+      "date": "2026-12-16T17",
+      "polls": 12,
+      "vehicle_records": 1513,
+      "path": "data/2026-12-16T17.jsonl"
+    },
+    {
+      "date": "2026-12-16T18",
+      "polls": 9,
+      "vehicle_records": 1253,
+      "path": "data/2026-12-16T18.jsonl"
+    },
+    {
+      "date": "2026-12-16T19",
+      "polls": 12,
+      "vehicle_records": 1499,
+      "path": "data/2026-12-16T19.jsonl"
+    },
+    {
+      "date": "2026-12-16T20",
+      "polls": 11,
+      "vehicle_records": 1667,
+      "path": "data/2026-12-16T20.jsonl"
+    },
+    {
+      "date": "2026-12-16T21",
+      "polls": 12,
+      "vehicle_records": 2072,
+      "path": "data/2026-12-16T21.jsonl"
+    },
+    {
+      "date": "2026-12-16T22",
+      "polls": 12,
+      "vehicle_records": 2010,
+      "path": "data/2026-12-16T22.jsonl"
+    },
+    {
+      "date": "2026-12-16T23",
+      "polls": 12,
+      "vehicle_records": 1694,
+      "path": "data/2026-12-16T23.jsonl"
+    },
+    {
+      "date": "2026-12-17",
+      "polls": 1,
+      "vehicle_records": 212,
+      "path": "data/2026-12-17.jsonl"
+    },
+    {
+      "date": "2026-12-17T00",
+      "polls": 11,
+      "vehicle_records": 1172,
+      "path": "data/2026-12-17T00.jsonl"
+    },
+    {
+      "date": "2026-12-17T01",
+      "polls": 12,
+      "vehicle_records": 1203,
+      "path": "data/2026-12-17T01.jsonl"
+    },
+    {
+      "date": "2026-12-17T02",
+      "polls": 11,
+      "vehicle_records": 853,
+      "path": "data/2026-12-17T02.jsonl"
     }
   ]
 }

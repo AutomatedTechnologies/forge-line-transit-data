@@ -1,6 +1,6 @@
 {
   "schema": "forge-line.telemetry/v1",
-  "index_updated_at": "2026-12-17T09:20:25Z",
+  "index_updated_at": "2026-12-17T15:57:38Z",
   "days": [
     {
       "date": "2026-10-03",
@@ -9364,8 +9364,8 @@
     },
     {
       "date": "2026-12-17",
-      "polls": 2,
-      "vehicle_records": 348,
+      "polls": 3,
+      "vehicle_records": 634,
       "path": "data/2026-12-17.jsonl"
     },
     {
@@ -9424,9 +9424,45 @@
     },
     {
       "date": "2026-12-17T09",
-      "polls": 3,
-      "vehicle_records": 69,
+      "polls": 12,
+      "vehicle_records": 430,
       "path": "data/2026-12-17T09.jsonl"
+    },
+    {
+      "date": "2026-12-17T10",
+      "polls": 12,
+      "vehicle_records": 984,
+      "path": "data/2026-12-17T10.jsonl"
+    },
+    {
+      "date": "2026-12-17T11",
+      "polls": 9,
+      "vehicle_records": 1133,
+      "path": "data/2026-12-17T11.jsonl"
+    },
+    {
+      "date": "2026-12-17T12",
+      "polls": 12,
+      "vehicle_records": 1823,
+      "path": "data/2026-12-17T12.jsonl"
+    },
+    {
+      "date": "2026-12-17T13",
+      "polls": 12,
+      "vehicle_records": 1701,
+      "path": "data/2026-12-17T13.jsonl"
+    },
+    {
+      "date": "2026-12-17T14",
+      "polls": 12,
+      "vehicle_records": 1835,
+      "path": "data/2026-12-17T14.jsonl"
+    },
+    {
+      "date": "2026-12-17T15",
+      "polls": 7,
+      "vehicle_records": 963,
+      "path": "data/2026-12-17T15.jsonl"
     }
   ]
 }
